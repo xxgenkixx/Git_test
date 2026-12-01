@@ -1,3 +1,4 @@
 sample
 プッシュの確認
 Pullの確認
+Fetchの確認
